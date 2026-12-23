@@ -1,0 +1,1 @@
+{ "name": "PageTurn.Demo", "references": ["PageTurn", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"] }

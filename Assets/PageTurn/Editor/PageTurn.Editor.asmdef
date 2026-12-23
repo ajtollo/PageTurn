@@ -1,0 +1,1 @@
+{ "name": "PageTurn.Editor", "references": ["PageTurn", "PageTurn.Demo", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"], "includePlatforms": ["Editor"] }
