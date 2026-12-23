@@ -6,7 +6,7 @@ A 3D book that shows your pictures and turns its pages with a real bend.
 
 The demo is a portfolio you can leaf through by dragging.
 
-**[See it moving and read the guide](https://claude.ai/artifact/SzBFzU7QzjyhRjT73rabr7#page-turn)**
+**[See it moving and read the guide](https://khesir-tech-art-packs.vercel.app/#page-turn)**
 
 ## Looks
 
